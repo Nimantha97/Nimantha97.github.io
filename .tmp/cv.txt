@@ -1,0 +1,130 @@
+ 
+Dialog - Internal 
+NIMANTHA GAYAN 
+BSc (Hons) in Software Engineering 
+0713377806 | nimanthagayan0309@gmail.com | LinkedIn | GitHub | Portfolio 
+PROFESSIONAL SUMMARY  
+Proactive Data Scientist and Software Engineer with 3+ years of experience building and deploying data pipelines, 
+ML/NLP and generative AI solutions in production. Delivered an LLM-based resume-screening engine, an AWS Bedrock  
+RAG assistant and MCP tool servers for AI agents, and automated telecom billing and revenue-share workflows. Adept 
+at working with cross-functional teams to deliver AI solutions aligned with business objectives. 
+PROFESSIONAL EXPERIENCE  
+Senior Software Engineer 
+Dialog Axiata PLC(Outsourced) | June 2026– Present 
+• Architected a Python/SQLAlchemy data pipeline automating revenue-share billing for 50+ telecom vendors, 
+aggregating multi-million-row usage data and applying tiered pricing (Slab/Tier/Fixed) with Decimal 
+precision - replacing a manual Excel process. 
+• Built an on-prem RAG assistant on AWS Bedrock with OpenSearch Serverless + Titan embeddings, answering 
+IdeaBiz operational questions over docs and live backends via tool-calling, with session and token/cost 
+tracking. 
+ 
+   Software Engineer 
+Dialog Axiata PLC(Outsourced) | January 2025 – June 2026 
+• Built and maintained the IdeaBiz admin dashboard (React, TypeScript, Redux Toolkit, TailwindCSS) with role-
+based access control; delivered backend REST APIs in FastAPI and Java Spring Boot with 98% unit-test 
+coverage (JUnit/Mockito), working in Agile sprints with Jenkins/Bitbucket CI/CD. 
+Trainee AI-Computer Vision Engineer 
+Softvil Technologies | February 2024 – January 2025 
+• Developed a production face-recognition system in Python/TensorFlow, fine-tuning deep models 
+(FaceNet, VGG16, MobileNet) for high accuracy with limited data and serving real-time inference via 
+Flask APIs.  
+• Optimised data-preprocessing pipelines with Pandas and NumPy, cutting processing time through 
+vectorisation and batch processing.   
+Data Science Internship 
+MAS Capital (Private) Limited | January 2023 – June 2023 
+• Built time-series forecasting models (ARIMA, Exponential Smoothing) to predict customer 
+payment behaviour, improving RFM-score accuracy by 25%.    
+• Automated Python data-processing scripts feeding Power BI and built DAX dashboards with 
+automated alerts (Power Automate) for real-time business intelligence on accounts-receivable 
+analytics.   
+KEY PROJECTS 
+IdeaBiz Telecom Billing & Invoice Management System | | Python, FastAPI, Whisper, BLIP, Groq LLaMA, MLflow 
+• Architected a production-grade billing engine for managing 150+ telecom vendors with complex pricing models 
+(Fixed, Slab, Tier), SMS type differentiation, and revenue-share calculations. 
+• Pandas-based ETL migrating legacy Excel billing into a normalised multi-MySQL schema; APScheduler-driven 
+monthly automation: pre-bill data-quality checks -> generation -> Excel/PDF export -> S3/SFTP -> email 
+notification. 
+Bank Voice Agent - Conversational AI Banking Platform | | Python, FastAPI, React, Groq LLaMA, Whisper, LangFuse | 
+GitHub | Live Demo (Personal Project) 
+• Built a full-stack voice AI banking platform with end-to-end pipeline (STT → LLM Agent → TTS) handling 6 service flows 
+(card management, transfers, account servicing, and more) using Groq LLaMA 3.3 70B and Whisper 
+• Engineered security-first architecture with identity verification, rate limiting, session management, and audit logging; 
+=====PAGE=====
+ 
+Dialog - Internal 
+integrated LangFuse for real-time AI observability and production tracing Deployed on Railway (FastAPI backend) and 
+Vercel (React frontend) with RESTful API design and custom intent classification for autonomous agent orchestration. 
+Multimodal Sight & Sound AI Agent | | Python, FastAPI, Whisper, BLIP, Groq LLaMA, MLflow| GitHub | (Personal Project) 
+• Built a multimodal AI agent capable of answering user questions based on audio, image, and video inputs using a unified 
+FastAPI backend 
+• Implemented speech-to-text transcription with Groq Whisper and image captioning using BLIP to extract contextual 
+information 
+• Logged inference runs using MLflow for experiment tracking, including inputs, outputs, and contextual metadata. 
+IdeaBiz AI Assistant - RAG on AWS Bedrock | | FastAPI, AWS Bedrock (Claude), OpenSearch Serverless, Titan Embeddings, 
+WebSocket 
+• Developed real-time CNN-based system for Tadasana pose alignment feedback using MediaPipe pose estimation 
+• Created web application with Flask for live video processing and real-time pose correction feedback 
+• Published research abstract at 8th International Research Conference, Uva Wellassa University 
+Real-time Yoga Pose Estimation System (Research) | | Python, Flask, CNN, MediaPipe | GitHub | (Personal Project) 
+• Developed real-time CNN-based system for Tadasana pose alignment feedback using MediaPipe pose estimation 
+• Created web application with Flask for live video processing and real-time pose correction feedback 
+• Published research abstract at 8th International Research Conference, Uva Wellassa University 
+ATS Resume Filtering Engine - LLM + NLP Scoring | | FastAPI, spaCy, scikit-learn, Groq LLaMA, PostgreSQL, Streamlit  
+• Hybrid scoring blends weighted keyword coverage, TF-IDF semantic similarity, and optional LLM relevance (synonym/equivalent-
+experience aware), with graceful fallback so screening never breaks.  
+• Bulk PDF/DOCX/ZIP ingestion, spaCy NER contact extraction, 0-100 ranking (Strong/Medium/Weak), CSV export, and an 
+accuracy-evaluation harness vs. recruiter-labelled ground truth. 
+TECHNICAL SKILLS  
+Data Science & Machine Learning: 
+• Large Language Models: LangChain, 
+LLaMA, OpenAI API, Qwen AI. 
+• Retrieval-Augmented Generation (RAG) pipelines 
+• Deep Learning: TensorFlow, PyTorch, CNN, 
+RNN, LSTM, Transformers 
+• Natural Language Processing (NLP) 
+• Data Analysis & Preprocessing: Pandas, 
+NumPy, Matplotlib, Feature Engineering, Data 
+Cleaning 
+Data Engineering & Pipelines:  
+• ETL design, multi-database modelling, 
+batch aggregation of large datasets, 
+Power BI / DAX, scheduled automation 
+(APScheduler) 
+ 
+. 
+Databases:  
+• MySQL, PostgreSQL, MongoDB, AstraDB, ChromaDB 
+Programming & Development: 
+• Software Engineering: OOP (SOLID Principles), 
+Data Structures & Algorithms, Design Patterns, 
+Agile/Scrum, Version Control (Git, GitHub, 
+Bitbucket). 
+• Languages: Python, Java, JavaScript/TypeScript, C, 
+SQL 
+• Frontend: React, Redux Toolkit, Next.js, HTML5, 
+CSS3, TailwindCSS, Bootstrap, Responsive Design 
+• Backend: Java Spring Boot, Flask, FAST API, RESTful 
+APIs, JPA/Hibernate 
+DevOps & Cloud: 
+• AWS (Bedrock, S3, EC2, Lambda), Docker, 
+Jenkins / GitHub Actions CI/CD, Nginx.
+   EDUCATION 
+Bachelor of Science (Honours) in Software Engineering 
+University of Kelaniya | 2020 – 2024 | GPA: 3.55/4.0 
+G.C.E. Advanced Level (2018): Combined Mathematics - A, Physics - B, Chemistry – B 
+ 
+ACHIEVEMENTS & LEADERSHIP 
+• Published Research: CNN-powered pose estimation systems at international conference. 
+• 4th Place, Junior Hackathon 2021 - Developed data-driven solution for real-world problem 
+• Organizing Committee, RealHack 3.0, 4.0, 5.0 - Software Engineering Students Association 
+• Committee Member, IEEE Student Branch, University of Kelaniya (2022–2024) 
+References 
+ 
+=====PAGE=====
+ 
+Dialog - Internal 
+• Dr. Nalin Warnajith - Head, Software Engineering Teaching Unit, University of Kelaniya - nwarnajith@kln.ac.lk  
+• Dr. Isuru Hewapathirana - Senior Lecturer, University of Kelaniya - ihewapathirana@kln.ac.lk  
+• Mr. Malinda Prasad - Architect, Dialog Axiata PLC - Malinda.Rathnayake@dialog.lk  
+• Mr. Ushan Nimanka - Tech Lead, Dialog Axiata PLC - Ushan.Kanahitiyanage@dialog.lk
+ 

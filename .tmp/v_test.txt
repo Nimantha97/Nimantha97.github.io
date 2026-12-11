@@ -1,0 +1,18 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mc:/Personal/Nimantha97.github.io[39m
+
+
+[31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Suites 2 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/test/app.test.tsx[2m [ src/test/app.test.tsx ][22m
+[41m[1m FAIL [22m[49m src/test/theme.test.ts[2m [ src/test/theme.test.ts ][22m
+[31m[1mError[22m: Cannot find package '@testing-library/dom' imported from c:\Personal\Nimantha97.github.io\node_modules\@testing-library\jest-dom\dist\vitest.mjs[39m
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m2 failed[39m[22m[90m (2)[39m
+[2m      Tests [22m [2mno tests[22m
+[2m   Start at [22m 00:17:30
+[2m   Duration [22m 27.39s[2m (transform 248ms, setup 0ms, collect 0ms, tests 0ms, environment 37.64s, prepare 10.15s)[22m
+
+EXIT 1 

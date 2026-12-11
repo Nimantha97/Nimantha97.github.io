@@ -2,145 +2,115 @@
 @tailwind components;
 @tailwind utilities;
 
-/* AI Portfolio Design System - Futuristic Theme */
-
+/*
+  Polar Aurora. Channels must match src/theme/tokens.ts (checked by tests).
+  bg      #0B1426  polar night
+  surface #101C33  polar night, raised
+  fg      #EEF2F6  frost white
+  muted   #A3AFC0  frost, secondary text
+  subtle  #7D8BA1  frost, labels and meta
+  accent  #3DF5A6  aurora green
+*/
 @layer base {
   :root {
-    /* Base Colors - Deep Space Theme */
-    --background: 222 47% 4%;
-    --foreground: 0 0% 98%;
+    --c-bg: 11 20 38;
+    --c-surface: 16 28 51;
+    --c-fg: 238 242 246;
+    --c-muted: 163 175 192;
+    --c-subtle: 125 139 161;
+    --c-accent: 61 245 166;
 
-    /* Card & Surface Colors */
-    --card: 222 44% 8%;
-    --card-foreground: 0 0% 98%;
-    --glass: 222 44% 10%;
-
-    /* Primary AI Colors - Neon Purple */
-    --primary: 271 91% 65%;
-    --primary-foreground: 0 0% 100%;
-    --primary-glow: 271 91% 75%;
-
-    /* Secondary AI Colors - Cyber Blue */
-    --secondary: 200 100% 60%;
-    --secondary-foreground: 222 47% 4%;
-    --secondary-glow: 200 100% 70%;
-
-    /* Accent Colors - Electric Pink */
-    --accent: 320 100% 65%;
-    --accent-foreground: 0 0% 100%;
-    --accent-glow: 320 100% 75%;
-
-    /* Neural Network Colors */
-    --neural: 180 100% 50%;
-    --neural-glow: 180 100% 60%;
-
-    /* UI Elements */
-    --muted: 222 30% 15%;
-    --muted-foreground: 220 15% 70%;
-    --border: 222 30% 20%;
-    --input: 222 44% 10%;
-    --ring: 271 91% 65%;
-
-    /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(271, 91%, 65%), hsl(200, 100%, 60%));
-    --gradient-secondary: linear-gradient(135deg, hsl(200, 100%, 60%), hsl(320, 100%, 65%));
-    --gradient-neural: linear-gradient(135deg, hsl(271, 91%, 65%), hsl(180, 100%, 50%));
-    --gradient-hero: linear-gradient(135deg, hsl(222, 47%, 6%) 0%, hsl(271, 50%, 12%) 50%, hsl(222, 47%, 6%) 100%);
-    --gradient-glass: linear-gradient(135deg, hsla(222, 44%, 15%, 0.8), hsla(271, 91%, 25%, 0.4));
-
-    /* Shadows & Glows */
-    --shadow-primary: 0 0 30px hsl(271, 91%, 65%, 0.3);
-    --shadow-secondary: 0 0 30px hsl(200, 100%, 60%, 0.3);
-    --shadow-accent: 0 0 30px hsl(320, 100%, 65%, 0.3);
-    --shadow-neural: 0 0 20px hsl(180, 100%, 50%, 0.4);
-    --shadow-glass: 0 8px 32px hsla(0, 0%, 0%, 0.37);
-
-    --radius: 0.75rem;
+    color-scheme: dark;
   }
-}
 
-/* Custom Animations */
-@keyframes float {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-20px) rotate(5deg); }
-}
-
-@keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 20px hsl(var(--primary), 0.5); }
-  50% { box-shadow: 0 0 40px hsl(var(--primary), 0.8); }
-}
-
-@keyframes neural-pulse {
-  0%, 100% { opacity: 0.3; transform: scale(1); }
-  50% { opacity: 0.8; transform: scale(1.1); }
-}
-
-@keyframes gradient-shift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
-@keyframes typewriter {
-  from { width: 0; }
-  to { width: 100%; }
-}
-
-@keyframes blink {
-  50% { border-color: transparent; }
-}
-
-/* Utility Classes */
-.glass-card {
-  background: hsl(var(--card));
-  backdrop-filter: blur(12px);
-  border: 1px solid hsl(var(--border));
-  box-shadow: 0 4px 20px hsla(0, 0%, 0%, 0.2);
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
-}
-
-.glass-card:hover {
-  border-color: hsl(var(--primary) / 0.4);
-  box-shadow: 0 8px 30px hsla(0, 0%, 0%, 0.3);
-}
-
-.card-hover {
-  transition: border-color 0.3s ease, transform 0.3s ease;
-}
-
-.card-hover:hover {
-  border-color: hsl(var(--primary) / 0.5);
-  transform: translateY(-2px);
-}
-
-.text-gradient {
-  background: var(--gradient-primary);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.typewriter {
-  border-right: 2px solid hsl(var(--primary));
-  animation: typewriter 3s steps(40) 1s 1 normal both, blink 1s steps(40) infinite;
-  overflow: hidden;
-  white-space: nowrap;
-}
-
-.floating {
-  animation: float 6s ease-in-out infinite;
-}
-
-.particle {
-  animation: neural-pulse 3s ease-in-out infinite;
-}
-
-@layer base {
-  * {
-    @apply border-border;
+  html {
+    @apply bg-bg text-fg antialiased;
+    font-feature-settings: "ss01", "cv11";
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply font-sans text-base leading-relaxed;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-accent text-bg;
+  }
+
+  :focus-visible {
+    @apply outline outline-2 outline-offset-4 outline-accent;
+  }
+
+  h1, h2, h3 {
+    @apply font-display text-fg;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  /* Small mono label used for section indexes and meta text */
+  .eyebrow {
+    @apply font-mono text-xs uppercase tracking-[0.18em] text-subtle;
+  }
+
+  .chip {
+    @apply inline-flex items-center rounded-full border border-fg/10 px-3 py-1 font-mono text-[0.72rem] text-muted;
+  }
+
+  /* Link with an aurora underline that grows on hover */
+  .link-line {
+    @apply relative inline-flex items-center gap-1.5 text-fg transition-colors hover:text-accent;
+  }
+  .link-line::after {
+    content: "";
+    @apply absolute -bottom-0.5 left-0 h-px w-full origin-left scale-x-0 bg-accent transition-transform duration-300;
+  }
+  .link-line:hover::after,
+  .link-line:focus-visible::after {
+    @apply scale-x-100;
+  }
+
+  /* Faint grid used behind the hero */
+  .grid-lines {
+    background-image:
+      linear-gradient(to right, rgb(var(--c-fg) / 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(var(--c-fg) / 0.045) 1px, transparent 1px);
+    background-size: 72px 72px;
+    mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 30%, transparent 80%);
+  }
+
+  /* Aurora band: layered blurred gradients, no images */
+  .aurora {
+    background:
+      radial-gradient(40% 60% at 30% 50%, rgb(var(--c-accent) / 0.22), transparent 70%),
+      radial-gradient(35% 50% at 70% 40%, rgb(var(--c-accent) / 0.12), transparent 70%),
+      radial-gradient(50% 40% at 50% 70%, rgb(var(--c-fg) / 0.05), transparent 70%);
+    filter: blur(40px);
+  }
+}
+
+/* Lenis smooth scroll */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

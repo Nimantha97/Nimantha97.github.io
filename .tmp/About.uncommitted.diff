@@ -1,0 +1,13 @@
+diff --git a/src/components/About.tsx b/src/components/About.tsx
+index 86a2791..cf6fc24 100644
+--- a/src/components/About.tsx
++++ b/src/components/About.tsx
+@@ -83,7 +83,7 @@ export const About = () => {
+           >
+             {[
+               { number: "2.5+", label: "Years Experience" },
+-              { number: "10+", label: "Projects Completed" },
++              { number: "30+", label: "Projects Completed" },
+               { number: "20+", label: "Technologies" },
+               { number: "98%", label: "Code Coverage" }
+             ].map((stat, index) => (

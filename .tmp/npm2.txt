@@ -1,0 +1,50 @@
+npm error code ERESOLVE
+npm error ERESOLVE could not resolve
+npm error
+npm error While resolving: nimantha-portfolio@2.0.0
+npm error Found: jiti@1.21.6
+npm error node_modules/jiti
+npm error   peerOptional jiti@"*" from eslint@9.32.0
+npm error   node_modules/eslint
+npm error     peer eslint@"^6.0.0 || ^7.0.0 || >=8.0.0" from @eslint-community/eslint-utils@4.7.0
+npm error     node_modules/@eslint-community/eslint-utils
+npm error       @eslint-community/eslint-utils@"^4.7.0" from @typescript-eslint/utils@8.38.0
+npm error       node_modules/@typescript-eslint/utils
+npm error         @typescript-eslint/utils@"8.38.0" from @typescript-eslint/eslint-plugin@8.38.0
+npm error         node_modules/@typescript-eslint/eslint-plugin
+npm error         2 more (@typescript-eslint/type-utils, typescript-eslint)
+npm error       1 more (eslint)
+npm error     peer eslint@"^8.57.0 || ^9.0.0" from @typescript-eslint/eslint-plugin@8.38.0
+npm error     node_modules/@typescript-eslint/eslint-plugin
+npm error       @typescript-eslint/eslint-plugin@"8.38.0" from typescript-eslint@8.38.0
+npm error       node_modules/typescript-eslint
+npm error         dev typescript-eslint@"^8.38.0" from the root project
+npm error     7 more (@typescript-eslint/parser, ...)
+npm error   jiti@"^1.21.6" from tailwindcss@3.4.17
+npm error   node_modules/tailwindcss
+npm error     peer tailwindcss@">=3.0.0 || insiders || >=4.0.0-alpha.20 || >=4.0.0-beta.1" from @tailwindcss/typography@0.5.16
+npm error     node_modules/@tailwindcss/typography
+npm error     tailwindcss@"^3.4.17" from lovable-tagger@1.1.9
+npm error     node_modules/lovable-tagger
+npm error     2 more (tailwindcss-animate, the root project)
+npm error
+npm error Could not resolve dependency:
+npm error lenis@"*" from the root project
+npm error
+npm error Conflicting peer dependency: jiti@2.7.0
+npm error node_modules/jiti
+npm error   peerOptional jiti@"^2.0.0" from @nuxt/kit@4.7.1
+npm error   node_modules/@nuxt/kit
+npm error     peerOptional @nuxt/kit@">=3.0.0" from lenis@1.3.30
+npm error     node_modules/lenis
+npm error       lenis@"*" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error C:\Users\Nimantha_200017\AppData\Local\npm-cache\_logs\2026-12-10T18_35_46_783Z-eresolve-report.txt
+npm error A complete log of this run can be found in: C:\Users\Nimantha_200017\AppData\Local\npm-cache\_logs\2026-12-10T18_35_46_783Z-debug-0.log
+NPM_DONE 
